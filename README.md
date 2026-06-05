@@ -26,9 +26,28 @@ $paper-pdf-cn-summary Read this PDF and summarize it in Chinese.
 ```text
 paper-pdf-cn-summary/
 ├── SKILL.md
-└── agents/
-    └── openai.yaml
+├── agents/
+│   └── openai.yaml
+└── runs/
+    └── usenix-security-26-cycle1/
+        ├── INDEX.md
+        ├── README.md
+        ├── meta/
+        ├── pdfs/
+        └── summary/
 ```
+
+## Generated Runs
+
+`runs/usenix-security-26-cycle1/` contains a completed run over the papers publicly available from the official USENIX Security '26 Cycle 1 Accepted Papers page:
+
+- Source page: https://www.usenix.org/conference/usenixsecurity26/cycle1-accepted-papers
+- Run date: 2026-06-05
+- Official entries parsed: 165
+- Public PDFs downloaded from official USENIX paper pages: 156
+- Markdown summaries or PDF-unavailable notes generated: 165
+
+USENIX states that Security '26 has two submission deadlines and that the Cycle 1 page provides prepublication versions of accepted papers from the first submission deadline. This run therefore reflects the officially published Cycle 1 accepted-papers page available on 2026-06-05, not necessarily the final full conference program after all cycles.
 
 ## Installation
 

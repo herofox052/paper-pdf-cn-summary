@@ -60,9 +60,28 @@ skill 会要求 Codex 先输出：
 ```text
 paper-pdf-cn-summary/
 ├── SKILL.md
-└── agents/
-    └── openai.yaml
+├── agents/
+│   └── openai.yaml
+└── runs/
+    └── usenix-security-26-cycle1/
+        ├── INDEX.md
+        ├── README.md
+        ├── meta/
+        ├── pdfs/
+        └── summary/
 ```
+
+## 已生成结果
+
+`runs/usenix-security-26-cycle1/` 保存了一次基于 USENIX Security '26 官方 Cycle 1 Accepted Papers 页面公开论文运行 `paper-pdf-cn-summary` 的结果：
+
+- 来源页面：https://www.usenix.org/conference/usenixsecurity26/cycle1-accepted-papers
+- 运行日期：2026-06-05
+- 解析官方条目：165 篇
+- 从 USENIX 官方论文页面下载的公开 PDF：156 份
+- 生成的 Markdown summary 或 PDF 暂不可用说明：165 份
+
+USENIX 官方页面说明 Security '26 有两个 submission deadlines，Cycle 1 页面提供的是第一轮 submission deadline accepted papers 的预印本。因此该结果对应 2026-06-05 可公开访问的官方 Cycle 1 accepted-papers 页面，不等同于所有 cycle 完成后的最终完整会议 program。
 
 ## 安装方式
 
